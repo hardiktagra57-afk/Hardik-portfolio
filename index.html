@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HARDIK — Musician Boy | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <main class="scroll-sequence" id="scroll-sequence">
+    <div class="sticky-stage">
+      <canvas id="sequence-canvas"></canvas>
+
+      <div class="portfolio-backdrop" aria-hidden="true">
+        <span class="portfolio-wordmark">PORTFOLIO</span>
+      </div>
+
+      <section class="hero-overlay" aria-label="Hardik Portfolio Hero">
+        <header class="hero-topbar">
+          <div class="brand-tag">
+            <span class="brand-tag__accent">MUSICIAN BOY</span>
+            <span class="brand-tag__sub">MUSICIAN · DESIGNER · SEO</span>
+          </div>
+
+          <div class="availability-tag">
+            <span>AVAILABLE FOR FREELANCE</span>
+            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
+            </svg>
+          </div>
+        </header>
+
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-identity">
+              <p class="hero-greeting">Hello, I'm</p>
+              <h1 class="hero-name">HARDIK</h1>
+              <p class="hero-roles">MUSICIAN · SINGER · GRAPHIC DESIGNER · SEO</p>
+              <p class="hero-bio">
+                Known as <strong>Musician Boy</strong> — crafting soulful music,
+                bold visuals, and SEO-driven digital work.
+              </p>
+            </div>
+
+            <div class="hero-status">
+              <span class="status-dot" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18" />
+                </svg>
+              </span>
+              <span>MUSICIAN BOY · AVAILABLE WORLDWIDE</span>
+            </div>
+          </div>
+
+          <div class="hero-center" aria-hidden="true"></div>
+
+          <div class="hero-right-slot" id="social-panel-slot">
+            <nav class="social-hex-card" aria-label="Social Media Links">
+              <div class="hex-cluster">
+                <div class="hex-row">
+                  <a class="hex-tile" href="#" data-platform="youtube" aria-label="YouTube">
+                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
+                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
+                    </svg>
+                    <svg class="hex-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.6 28.6 0 0 0 1.96 12c0 1.66.16 3.31.46 4.81a2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95c.3-1.5.46-3.15.46-4.81s-.16-3.31-.46-4.81ZM10 15.14V8.86L15.4 12 10 15.14Z" />
+                    </svg>
+                  </a>
+
+                  <a class="hex-tile" href="#" data-platform="instagram" aria-label="Instagram">
+                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
+                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
+                    </svg>
+                    <svg class="hex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                      <circle cx="12" cy="12" r="3.8" />
+                      <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                  </a>
+                </div>
+
+                <div class="hex-row hex-row--mid">
+                  <a class="hex-tile" href="#" data-platform="tiktok" aria-label="TikTok">
+                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
+                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
+                    </svg>
+                    <svg class="hex-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M16.8 5.2a4.6 4.6 0 0 0 2.7 1.3v2.7a7.2 7.2 0 0 1-2.7-.8v6.1a5.4 5.4 0 1 1-4.7-5.35v2.8a2.7 2.7 0 1 0 1.9 2.55V3.5h2.8v1.7Z" />
+                    </svg>
+                  </a>
+
+                  <a class="hex-tile hex-tile--center" href="#" data-platform="hub" aria-label="Featured Link">
+                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
+                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
+                    </svg>
+                    <span class="center-orb" aria-hidden="true"></span>
+                  </a>
+
+                  <a class="hex-tile" href="#" data-platform="creator" aria-label="Creative Profile">
+                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
+                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
+                    </svg>
+                    <svg class="hex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M12 4L20 12L12 20L4 12L12 4Z" />
+                      <circle cx="12" cy="12" r="2.1" fill="currentColor" stroke="none" />
+                    </svg>
+                  </a>
+                </div>
+
+                <div class="hex-row">
+                  <a class="hex-tile" href="#" data-platform="linkedin" aria-label="LinkedIn">
+                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
+                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
+                    </svg>
+                    <svg class="hex-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M5.2 3.5h13.6A1.7 1.7 0 0 1 20.5 5.2v13.6a1.7 1.7 0 0 1-1.7 1.7H5.2a1.7 1.7 0 0 1-1.7-1.7V5.2a1.7 1.7 0 0 1 1.7-1.7Zm3.1 13.7v-6.6H6.1v6.6h2.2Zm-1.1-7.5a1.28 1.28 0 1 0 0-2.56 1.28 1.28 0 0 0 0 2.56Zm11.1 7.5v-3.6c0-1.93-1.03-2.83-2.4-2.83-1.1 0-1.6.6-1.88 1.03v-.88h-2.18c.03.6 0 6.28 0 6.28h2.18v-3.51c0-.19.01-.38.07-.52.15-.38.5-.78 1.08-.78.76 0 1.07.58 1.07 1.44v3.37h2.06Z" />
+                    </svg>
+                  </a>
+
+                  <a class="hex-tile" href="#" data-platform="x" aria-label="X">
+                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
+                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
+                    </svg>
+                    <svg class="hex-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M17.6 4h2.7l-5.9 6.75L21.3 20h-5.4l-4.24-5.54L6.82 20H4.1l6.31-7.22L3.8 4h5.54l3.83 5.06L17.6 4Zm-.95 14.38h1.5L8.51 5.53H6.9l9.75 12.85Z" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="scroll-sequence.js?v=2"></script>
+  <script src="social-panel.js?v=1"></script>
+</body>
+</html>

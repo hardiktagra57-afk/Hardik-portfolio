@@ -1,0 +1,19 @@
+# Local Windows development launcher (contains machine-specific paths)
+launch-browser.ps1
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# Local dependencies / temp artifacts
+node_modules/
+tmp/
+temp/
