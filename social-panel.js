@@ -1,13 +1,11 @@
 (() => {
-  // Add profile URLs here when ready (leave empty until provided).
+  // Default routes point to the dedicated social profile pages.
+  // Replace any value with an external https:// URL when ready to link out directly.
   const SOCIAL_LINKS = {
-    youtube: "",
-    instagram: "",
-    tiktok: "",
-    hub: "",
-    creator: "",
-    linkedin: "",
-    x: ""
+    youtube: "youtube.html",
+    instagram: "instagram.html",
+    linkedin: "linkedin.html",
+    x: "x.html"
   };
 
   const tiles = document.querySelectorAll(".hex-tile[data-platform]");
@@ -19,8 +17,13 @@
 
     if (url) {
       tile.setAttribute("href", url);
-      tile.setAttribute("target", "_blank");
-      tile.setAttribute("rel", "noopener noreferrer");
+      if (/^https?:\/\//i.test(url)) {
+        tile.setAttribute("target", "_blank");
+        tile.setAttribute("rel", "noopener noreferrer");
+      } else {
+        tile.removeAttribute("target");
+        tile.removeAttribute("rel");
+      }
       tile.dataset.ready = "true";
     } else {
       tile.setAttribute("href", "#");

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="robots" content="noindex, follow" />
+  <title>404 — Page Not Found | HARDIK Portfolio</title>
+  <meta
+    name="description"
+    content="The requested page could not be found on the HARDIK (Musician Boy) portfolio website. Return home or browse Freelance Projects."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="social-pages.css?v=3" />
+</head>
+<body class="social-page">
+  <div class="social-atmosphere" aria-hidden="true"></div>
+  <canvas id="ambient-bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="social-topbar">
+    <div class="social-topbar__inner">
+      <a href="index.html" class="brand-tag social-brand-link" aria-label="Back to HARDIK Portfolio Home">
+        <span class="brand-tag__accent">HARDIK</span>
+        <span class="brand-tag__sub">PORTFOLIO</span>
+      </a>
+
+      <nav class="social-topbar__nav" aria-label="Primary navigation">
+        <a href="index.html" class="social-nav-btn">Home</a>
+        <a href="freelance-projects.html" class="social-nav-btn">Freelance Projects</a>
+        <span class="social-nav-divider" aria-hidden="true"></span>
+        <a href="youtube.html" class="social-nav-btn">YouTube</a>
+        <a href="instagram.html" class="social-nav-btn">Instagram</a>
+        <a href="linkedin.html" class="social-nav-btn">LinkedIn</a>
+        <a href="x.html" class="social-nav-btn">X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="social-main" style="display:grid;place-items:center;min-height:calc(100dvh - 150px);">
+    <section class="s-card profile-reveal" style="width:min(100%, 640px);padding:clamp(24px,4vw,44px);text-align:center;">
+      <span class="s-badge">ERROR 404</span>
+      <h1
+        style="margin:14px 0 10px;font-family:'Anton',Impact,sans-serif;font-size:clamp(3rem,10vw,5.6rem);line-height:0.95;letter-spacing:0.03em;"
+      >
+        PAGE NOT FOUND
+      </h1>
+      <p class="s-subtle" style="margin:0 auto 24px;max-width:46ch;">
+        The page you requested does not exist or may have moved. Explore Hardik's portfolio homepage or freelance disciplines below.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+        <a href="index.html" class="s-btn s-btn--primary">Back to Home</a>
+        <a href="freelance-projects.html" class="s-btn">Freelance Projects</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="ambient-bg.js?v=3"></script>
+</body>
+</html>

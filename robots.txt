@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hardik-portfolio-website-mu.vercel.app/sitemap.xml

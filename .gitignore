@@ -17,3 +17,9 @@ desktop.ini
 node_modules/
 tmp/
 temp/
+
+# Vercel CLI link metadata
+.vercel/
+
+.vercel
+.env*

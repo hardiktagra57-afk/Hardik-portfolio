@@ -3,16 +3,120 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HARDIK — Musician Boy | Portfolio</title>
+  <meta name="theme-color" content="#000000" />
+  <meta name="robots" content="index, follow" />
+  <title>HARDIK (Musician Boy) — Musician, Graphic Designer &amp; SEO Portfolio</title>
+  <meta
+    name="description"
+    content="Official portfolio of HARDIK (Musician Boy) — musician, singer, graphic designer, and SEO specialist crafting AI videos, editorial graphics, vibe-coded web builds, video edits, and brand systems."
+  />
+  <link rel="canonical" href="https://hardik-portfolio-website-mu.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="HARDIK Portfolio" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="HARDIK (Musician Boy) — Musician, Graphic Designer &amp; SEO Portfolio" />
+  <meta
+    property="og:description"
+    content="Explore soulful music, bold graphic design, AI video direction, vibe-coded web experiences, and SEO-driven digital work by HARDIK."
+  />
+  <meta property="og:url" content="https://hardik-portfolio-website-mu.vercel.app/" />
+  <meta
+    property="og:image"
+    content="https://hardik-portfolio-website-mu.vercel.app/Subject_transforms_between_refer_48c92f97_1080p-ezgif-split/ezgif-frame-001.png"
+  />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+  <meta property="og:image:alt" content="Portrait of Hardik (Musician Boy) set against a crimson backlit portfolio backdrop" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HARDIK (Musician Boy) — Musician, Graphic Designer &amp; SEO Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Portfolio of HARDIK (Musician Boy): music, singing, graphic design, AI videos, video editing, vibe coding, and brand projects."
+  />
+  <meta
+    name="twitter:image"
+    content="https://hardik-portfolio-website-mu.vercel.app/Subject_transforms_between_refer_48c92f97_1080p-ezgif-split/ezgif-frame-001.png"
+  />
+  <meta name="twitter:image:alt" content="Portrait of Hardik (Musician Boy) in his portfolio hero stage" />
+
+  <!-- Structured Data (Verified Identity & Site Metadata Only) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://hardik-portfolio-website-mu.vercel.app/#person",
+        "name": "Hardik",
+        "alternateName": "Musician Boy",
+        "url": "https://hardik-portfolio-website-mu.vercel.app/",
+        "image": "https://hardik-portfolio-website-mu.vercel.app/Subject_transforms_between_refer_48c92f97_1080p-ezgif-split/ezgif-frame-001.png",
+        "jobTitle": [
+          "Musician",
+          "Singer",
+          "Graphic Designer",
+          "SEO Specialist"
+        ],
+        "description": "Known as Musician Boy — crafting soulful music, bold visuals, and SEO-driven digital work.",
+        "knowsAbout": [
+          "Music",
+          "Singing",
+          "Graphic Design",
+          "Search Engine Optimization",
+          "AI Videos",
+          "Vibe Coding",
+          "Video Editing",
+          "Brand Design"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://hardik-portfolio-website-mu.vercel.app/#website",
+        "name": "HARDIK — Musician Boy Portfolio",
+        "url": "https://hardik-portfolio-website-mu.vercel.app/",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://hardik-portfolio-website-mu.vercel.app/#person"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://hardik-portfolio-website-mu.vercel.app/#webpage",
+        "url": "https://hardik-portfolio-website-mu.vercel.app/",
+        "name": "HARDIK (Musician Boy) — Musician, Graphic Designer & SEO Portfolio",
+        "isPartOf": {
+          "@id": "https://hardik-portfolio-website-mu.vercel.app/#website"
+        },
+        "about": {
+          "@id": "https://hardik-portfolio-website-mu.vercel.app/#person"
+        }
+      }
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="Subject_transforms_between_refer_48c92f97_1080p-ezgif-split/ezgif-frame-001.png" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="category-visuals.css?v=2" />
 </head>
 <body>
-  <main class="scroll-sequence" id="scroll-sequence">
-    <div class="sticky-stage">
-      <canvas id="sequence-canvas"></canvas>
+  <main id="main-content">
+    <div class="scroll-sequence" id="scroll-sequence">
+      <div class="sticky-stage">
+        <canvas
+          id="sequence-canvas"
+          role="img"
+          aria-label="Interactive 238-frame animated portrait of Hardik (Musician Boy)"
+        ></canvas>
+        <canvas id="ambient-bg-canvas" aria-hidden="true"></canvas>
 
       <div class="portfolio-backdrop" aria-hidden="true">
         <span class="portfolio-wordmark">PORTFOLIO</span>
@@ -21,15 +125,22 @@
       <section class="hero-overlay" aria-label="Hardik Portfolio Hero">
         <header class="hero-topbar">
           <div class="brand-tag">
-            <span class="brand-tag__accent">MUSICIAN BOY</span>
+            <span class="brand-tag__accent">HARDIK</span>
             <span class="brand-tag__sub">MUSICIAN · DESIGNER · SEO</span>
           </div>
 
-          <div class="availability-tag">
-            <span>AVAILABLE FOR FREELANCE</span>
-            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
-            </svg>
+          <div class="topbar-right">
+            <nav class="topbar-nav" aria-label="Primary Navigation">
+              <a class="hero-nav-link" href="freelance-projects.html">
+                <span>FREELANCE PROJECTS</span>
+                <span class="hero-nav-link__arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </nav>
+
+            <div class="availability-tag">
+              <span class="availability-tag__text">AVAILABLE FOR FREELANCE</span>
+              <span class="availability-dot" aria-hidden="true"></span>
+            </div>
           </div>
         </header>
 
@@ -60,9 +171,9 @@
 
           <div class="hero-right-slot" id="social-panel-slot">
             <nav class="social-hex-card" aria-label="Social Media Links">
-              <div class="hex-cluster">
+              <div class="hex-cluster hex-cluster--four">
                 <div class="hex-row">
-                  <a class="hex-tile" href="#" data-platform="youtube" aria-label="YouTube">
+                  <a class="hex-tile" href="youtube.html" data-platform="youtube" aria-label="YouTube">
                     <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
                       <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
                     </svg>
@@ -70,8 +181,10 @@
                       <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.6 28.6 0 0 0 1.96 12c0 1.66.16 3.31.46 4.81a2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95c.3-1.5.46-3.15.46-4.81s-.16-3.31-.46-4.81ZM10 15.14V8.86L15.4 12 10 15.14Z" />
                     </svg>
                   </a>
+                </div>
 
-                  <a class="hex-tile" href="#" data-platform="instagram" aria-label="Instagram">
+                <div class="hex-row hex-row--mid">
+                  <a class="hex-tile" href="instagram.html" data-platform="instagram" aria-label="Instagram">
                     <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
                       <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
                     </svg>
@@ -81,38 +194,8 @@
                       <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
                     </svg>
                   </a>
-                </div>
 
-                <div class="hex-row hex-row--mid">
-                  <a class="hex-tile" href="#" data-platform="tiktok" aria-label="TikTok">
-                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
-                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
-                    </svg>
-                    <svg class="hex-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M16.8 5.2a4.6 4.6 0 0 0 2.7 1.3v2.7a7.2 7.2 0 0 1-2.7-.8v6.1a5.4 5.4 0 1 1-4.7-5.35v2.8a2.7 2.7 0 1 0 1.9 2.55V3.5h2.8v1.7Z" />
-                    </svg>
-                  </a>
-
-                  <a class="hex-tile hex-tile--center" href="#" data-platform="hub" aria-label="Featured Link">
-                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
-                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
-                    </svg>
-                    <span class="center-orb" aria-hidden="true"></span>
-                  </a>
-
-                  <a class="hex-tile" href="#" data-platform="creator" aria-label="Creative Profile">
-                    <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
-                      <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
-                    </svg>
-                    <svg class="hex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                      <path d="M12 4L20 12L12 20L4 12L12 4Z" />
-                      <circle cx="12" cy="12" r="2.1" fill="currentColor" stroke="none" />
-                    </svg>
-                  </a>
-                </div>
-
-                <div class="hex-row">
-                  <a class="hex-tile" href="#" data-platform="linkedin" aria-label="LinkedIn">
+                  <a class="hex-tile" href="linkedin.html" data-platform="linkedin" aria-label="LinkedIn">
                     <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
                       <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
                     </svg>
@@ -120,8 +203,10 @@
                       <path d="M5.2 3.5h13.6A1.7 1.7 0 0 1 20.5 5.2v13.6a1.7 1.7 0 0 1-1.7 1.7H5.2a1.7 1.7 0 0 1-1.7-1.7V5.2a1.7 1.7 0 0 1 1.7-1.7Zm3.1 13.7v-6.6H6.1v6.6h2.2Zm-1.1-7.5a1.28 1.28 0 1 0 0-2.56 1.28 1.28 0 0 0 0 2.56Zm11.1 7.5v-3.6c0-1.93-1.03-2.83-2.4-2.83-1.1 0-1.6.6-1.88 1.03v-.88h-2.18c.03.6 0 6.28 0 6.28h2.18v-3.51c0-.19.01-.38.07-.52.15-.38.5-.78 1.08-.78.76 0 1.07.58 1.07 1.44v3.37h2.06Z" />
                     </svg>
                   </a>
+                </div>
 
-                  <a class="hex-tile" href="#" data-platform="x" aria-label="X">
+                <div class="hex-row">
+                  <a class="hex-tile" href="x.html" data-platform="x" aria-label="X (Twitter)">
                     <svg class="hex-bg" viewBox="0 0 86 96" aria-hidden="true">
                       <polygon points="43,2 84,25 84,71 43,94 2,71 2,25" />
                     </svg>
@@ -135,9 +220,82 @@
           </div>
         </div>
       </section>
+      </div>
     </div>
+
+    <!-- Dedicated Homepage Scroll Section: FREELANCE PROJECTS -->
+    <section
+      class="home-freelance"
+      id="freelance-showcase"
+      aria-labelledby="home-freelance-heading"
+    >
+      <div class="home-freelance__backdrop" id="home-freelance-backdrop" aria-hidden="true">
+        <span class="home-freelance__wordmark">FREELANCE</span>
+      </div>
+
+      <div class="home-freelance__inner">
+        <header class="home-freelance__header" data-reveal>
+          <div class="home-freelance__titles">
+            <p class="home-freelance__eyebrow">Selected Disciplines</p>
+            <h2 class="home-freelance__heading" id="home-freelance-heading">
+              FREELANCE PROJECTS
+            </h2>
+            <p class="home-freelance__sub">
+              Five creative &amp; technical disciplines crafted by <strong>Musician Boy</strong> —
+              from generative AI cinema and graphic art to vibe-coded web apps.
+            </p>
+          </div>
+
+          <a class="explore-projects-btn" href="freelance-projects.html">
+            <span>EXPLORE ALL PROJECTS</span>
+            <span class="explore-projects-btn__arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </header>
+
+        <div class="home-categories-grid" id="home-categories-grid"></div>
+        <noscript>
+          <ul class="noscript-links">
+            <li><a href="freelance-projects.html#ai-videos">01. AI Videos</a></li>
+            <li><a href="freelance-projects.html#graphic-design">02. Graphic Design</a></li>
+            <li><a href="freelance-projects.html#vibe-coding-projects">03. Vibe Coding Projects</a></li>
+            <li><a href="freelance-projects.html#video-editing">04. Video Editing</a></li>
+            <li><a href="freelance-projects.html#brand-projects">05. Brand Projects</a></li>
+          </ul>
+        </noscript>
+      </div>
+    </section>
   </main>
-  <script src="scroll-sequence.js?v=2"></script>
-  <script src="social-panel.js?v=1"></script>
+
+  <footer class="site-footer" aria-label="Site navigation and portfolio summary">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <img
+          class="mb-logo mb-logo--footer"
+          src="assets/musician-boy-logo.svg"
+          alt="Musician Boy"
+          width="112"
+          height="35"
+          loading="lazy"
+          decoding="async"
+        />
+        <span class="site-footer__copy">HARDIK · Musician, Graphic Designer &amp; SEO</span>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="freelance-projects.html">Freelance Projects</a>
+        <a href="youtube.html">YouTube</a>
+        <a href="instagram.html">Instagram</a>
+        <a href="linkedin.html">LinkedIn</a>
+        <a href="x.html">X</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="scroll-sequence.js?v=4"></script>
+  <script src="social-panel.js?v=2"></script>
+  <script src="ambient-bg.js?v=3"></script>
+  <script src="projects-data.js?v=2"></script>
+  <script src="category-visuals.js?v=1"></script>
+  <script src="home-freelance.js?v=1"></script>
 </body>
 </html>

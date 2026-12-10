@@ -1,0 +1,470 @@
+/* Shared Distinctive Animated Category Artworks (used on both Homepage & Freelance Projects) */
+
+.cat-art {
+  position: relative;
+  width: 100%;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 14px;
+  background: radial-gradient(
+    ellipse 85% 90% at 50% 50%,
+    rgba(230, 28, 36, 0.08) 0%,
+    rgba(10, 10, 14, 0.65) 75%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* 01. AI VIDEOS — Futuristic neural lens rings & scanline */
+.cat-art--ai .ai-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px dashed rgba(230, 28, 36, 0.48);
+  transition: transform 0.5s ease;
+}
+
+.ai-ring--outer {
+  width: 86px;
+  height: 86px;
+  animation: spinSlow 18s linear infinite;
+}
+
+.ai-ring--inner {
+  width: 58px;
+  height: 58px;
+  border-color: rgba(255, 255, 255, 0.24);
+  animation: spinReverse 11s linear infinite;
+}
+
+.ai-core {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 68, 76, 0.9) 0%, rgba(204, 18, 26, 0.25) 70%, transparent 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 24px rgba(230, 28, 36, 0.55);
+  animation: corePulse 2.8s ease-in-out infinite;
+}
+
+.ai-core__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.ai-scanline {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 72, 82, 0.8), transparent);
+  animation: scanSweep 3.4s ease-in-out infinite;
+}
+
+.ai-node {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--red-bright);
+  box-shadow: 0 0 10px rgba(230, 28, 36, 0.8);
+}
+
+.ai-node--a { top: 22%; left: 26%; }
+.ai-node--b { top: 68%; right: 24%; }
+.ai-node--c { bottom: 20%; left: 32%; background: #ffffff; }
+
+/* 02. GRAPHIC DESIGN — Layered floating posters */
+.cat-art--graphic .poster-layer {
+  position: absolute;
+  width: 66px;
+  height: 82px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(155deg, #17171d 0%, #0b0b0e 100%);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.poster-layer--back {
+  transform: translate(-26px, 4px) rotate(-10deg);
+  padding: 10px;
+}
+
+.poster-layer--mid {
+  transform: translate(26px, 4px) rotate(10deg);
+  padding: 10px;
+}
+
+.poster-layer--front {
+  transform: translateY(-2px) rotate(-2deg);
+  border-color: rgba(230, 28, 36, 0.55);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.category-card:hover .poster-layer--back,
+.home-cat-card:hover .poster-layer--back {
+  transform: translate(-36px, 0) rotate(-14deg);
+}
+
+.category-card:hover .poster-layer--mid,
+.home-cat-card:hover .poster-layer--mid {
+  transform: translate(36px, 0) rotate(14deg);
+}
+
+.category-card:hover .poster-layer--front,
+.home-cat-card:hover .poster-layer--front {
+  transform: translateY(-6px) rotate(0deg) scale(1.04);
+}
+
+.poster-badge {
+  align-self: flex-start;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  background: var(--red-bright);
+  color: #ffffff;
+}
+
+.poster-title-bar {
+  display: block;
+  height: 6px;
+  width: 100%;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.poster-sub-bar {
+  display: block;
+  height: 4px;
+  width: 65%;
+  border-radius: 2px;
+  background: rgba(230, 28, 36, 0.7);
+}
+
+.poster-line {
+  display: block;
+  height: 4px;
+  width: 75%;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.poster-line--short {
+  width: 50%;
+  margin-top: 8px;
+}
+
+.poster-circle {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(230, 28, 36, 0.6);
+}
+
+/* 03. VIBE CODING PROJECTS — Futuristic mini browser & code terminal */
+.vc-mini-window {
+  width: 78%;
+  max-width: 240px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0c0d11;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.category-card:hover .vc-mini-window,
+.home-cat-card:hover .vc-mini-window {
+  transform: translateY(-3px) scale(1.03);
+  border-color: rgba(230, 28, 36, 0.65);
+}
+
+.vc-mini-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.vc-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.vc-dot--red {
+  background: var(--red-bright);
+}
+
+.vc-mini-url {
+  margin-left: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+}
+
+.vc-mini-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+}
+
+.vc-code-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.vc-code-line {
+  display: block;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.vc-code-line--w1 { width: 88%; }
+.vc-code-line--w2 { width: 64%; }
+.vc-code-line--w3 { width: 76%; }
+.vc-code-line--red { background: rgba(230, 28, 36, 0.78); }
+
+.vc-mini-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: #ffffff;
+  background: rgba(230, 28, 36, 0.18);
+  border: 1px solid rgba(230, 28, 36, 0.52);
+}
+
+.vc-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 10px;
+  background: var(--red-bright);
+  animation: blinkCursor 1s steps(2, start) infinite;
+}
+
+/* 04. VIDEO EDITING — Animated film strip & moving timeline playhead */
+.film-strip {
+  width: 82%;
+  max-width: 260px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: #0b0b0f;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.film-holes {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.film-holes span {
+  width: 14px;
+  height: 5px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.timeline-tracks {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px 0;
+}
+
+.track-row {
+  display: flex;
+  gap: 6px;
+  height: 11px;
+}
+
+.clip {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.clip--red {
+  background: linear-gradient(90deg, rgba(230, 28, 36, 0.72), rgba(160, 12, 20, 0.55));
+  border-color: rgba(230, 28, 36, 0.8);
+}
+
+.clip--a { width: 42%; }
+.clip--b { width: 52%; }
+.clip--c { width: 32%; margin-left: 10%; }
+.clip--d { width: 48%; }
+
+.playhead {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(230, 28, 36, 0.95);
+  animation: playheadSlide 3.6s ease-in-out infinite;
+}
+
+/* 05. BRAND PROJECTS — Geometric logo construction grid & swatch pills */
+.brand-grid-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.brand-circle--outer {
+  width: 84px;
+  height: 84px;
+}
+
+.brand-circle--inner {
+  width: 54px;
+  height: 54px;
+  border-color: rgba(230, 28, 36, 0.45);
+}
+
+.category-card:hover .brand-circle--outer,
+.home-cat-card:hover .brand-circle--outer {
+  transform: scale(1.08);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.brand-axis {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.brand-axis--x {
+  width: 120px;
+  height: 1px;
+}
+
+.brand-axis--y {
+  width: 1px;
+  height: 92px;
+}
+
+.brand-monogram {
+  position: relative;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 20px;
+  color: #ffffff;
+  background: rgba(16, 16, 20, 0.95);
+  border: 1px solid rgba(230, 28, 36, 0.68);
+  box-shadow: 0 0 22px rgba(230, 28, 36, 0.24);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.category-card:hover .brand-monogram,
+.home-cat-card:hover .brand-monogram {
+  transform: rotate(-6deg) scale(1.08);
+}
+
+.brand-swatches {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  display: flex;
+  gap: 5px;
+}
+
+.swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.swatch--red { background: var(--red-bright); }
+.swatch--white { background: #f4f4f5; }
+.swatch--dark { background: #18181b; }
+
+@keyframes spinSlow {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes corePulse {
+  0%, 100% { transform: scale(1); opacity: 0.92; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+
+@keyframes scanSweep {
+  0%, 100% { transform: translateY(-26px); opacity: 0.25; }
+  50% { transform: translateY(26px); opacity: 0.95; }
+}
+
+@keyframes blinkCursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes playheadSlide {
+  0%, 100% { left: 10%; }
+  50% { left: 86%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-ring--outer,
+  .ai-ring--inner,
+  .ai-core,
+  .ai-scanline,
+  .vc-cursor,
+  .playhead {
+    animation: none !important;
+  }
+}
